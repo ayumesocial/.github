@@ -1,4 +1,9 @@
-## Hi there 👋
+## Ayume official GitHub organization
+
+**💦 Greetings, user. 👋 Welcome to the Ayume Social Media platform GitHub organization!**
+
+✨ Here, you can view all our public code and open-source libraries.
+☘️ Also, you can see all our contributors and members. All our backend and frontend team.
 
 <!--
 
